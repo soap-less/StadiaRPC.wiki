@@ -5,6 +5,7 @@ OK, so you have a Chromecast/Pixel phone and a computer, and you really want to 
 ### Initial Setup
 
 1. Enable CC/Pixel RPC support in the settings tab on the StadiaRPC(You probably already did this, since you ended up here).
+
 ![](https://i.imgur.com/BTxBLgd.png)
 
 2. Make sure you have everything installed and opened up(including the desktop application and both chrome extensions).
